@@ -1,24 +1,15 @@
-#include <stdio.h> 
-#include <stdlib.h>
-#include <ctype.h>
-    //testando variáveis locais e globais
-        int idade0 = 3;
-    int main(){
-        int idade1 = 2;
-        printf("Hello, world!\n");
-        printf("Estudando Tabela ASCII\n");
-        printf("Caractere alfanumérico: %c.\n", 01101100);
-        printf("%d.\n", idade1);
-        {
-        int idade2 = 9;
-        printf("%d.\n", idade2);
-        printf("%d.", idade0);
-        float media = 19;
-        printf("A média é: %f.\n", media);
-    }
-        printf("Digite sua idade: ");
-        scanf("%d", &idade0);
-        printf("Sua idade é: %d.\n", idade0);
-        float media = 2 + 5.9 + 7.4 + 8.6 / 4;
-        printf("Sua média é: %f.\n", media);
-    }
+#include <stdio.h>
+int main(){
+float media, nota1, nota2, nota3, nota4;
+printf("Digite respectivas notas abaixo %c.\n", 31);
+printf("Matematica: "); scanf("%f", &nota1);
+printf("Sua nota em matematica: %.2f\n", nota1);
+printf("Lingua Portuguesa: "); scanf("%f", &nota2); 
+printf("Sua nota em Lingua Portuguesa: %.2f.\n", nota2);
+printf("Geografia: "); scanf("%f", &nota3);
+printf("Sua nota em Geografia: %.2f.\n", nota3);
+printf("Algebra: "); scanf("%f", &nota4);
+printf("Sua nota em Algebra: %.2f.\n", nota4);
+    media = (nota1 + nota2 + nota3 + nota4) / 4;
+printf("Sua media foi: %.2f", media);
+}
