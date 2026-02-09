@@ -13,5 +13,5 @@ printf("Sua nota em Algebra: %.2f.\n", nota4);
     media = (nota1 + nota2 + nota3 + nota4) / 4;
 printf("Sua media foi: %.2f", media);
     if (media > 6.0) {printf("Parabéns!! Você foi aprovado!\n");}
-    else {printf("Que pena. Aluno reprovado."\n);}
+    else {printf("Que pena. Aluno reprovado.\n");}
 }
